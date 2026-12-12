@@ -7,5 +7,7 @@ city: Basel
 street: Voltaplatz
 housenumber: "1"
 phone: "+41616921180"
-opening_hours: Mo-Fr 07:00-18:30; Sa,Su 08:00-18:00
+opening_hours: Mo-Fr 07:00-18:30; Sa,Su 08:00-18:00; 2026 Dec 05,Dec 06 08:00-18:00;
+    2026 Dec 24,Dec 26,Dec 27,Dec 28,Dec 29,Dec 30 08:00-16:00; 2026 Dec 31 08:00-14:00;
+    2026 Dec 25 closed; 2027 Jan 01 closed
 website: https://baeckereikult.ch/

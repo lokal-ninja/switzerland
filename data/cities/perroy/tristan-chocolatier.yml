@@ -7,5 +7,6 @@ city: Perroy
 street: Chemin des Quatre-Vents
 housenumber: "1"
 phone: +41 21 807 21 25
-opening_hours: Tu-Fr 10:00-12:00,13:30-18:30; Sa 09:00-16:30
+opening_hours: Tu-Fr 10:00-12:00,13:30-18:30; Sa 09:00-16:30; week 52 Fr,Sa off; week
+    01-02 Tu-Sa off
 website: https://www.chocolatier-tristan.ch/

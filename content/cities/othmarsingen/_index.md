@@ -1,6 +1,6 @@
 ---
 title: Othmarsingen
 url: /othmarsingen/
-latitude: 47.399
-longitude: 8.219
+latitude: 47.401
+longitude: 8.215
 ---

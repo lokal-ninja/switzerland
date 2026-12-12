@@ -1,6 +1,6 @@
 ---
 title: Cadenazzo
 url: /cadenazzo/
-latitude: 46.152
-longitude: 8.956
+latitude: 46.151
+longitude: 8.948
 ---

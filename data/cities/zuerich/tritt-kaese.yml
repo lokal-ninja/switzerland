@@ -7,5 +7,6 @@ city: Zürich
 street: Buchzelgstrasse
 housenumber: "36"
 phone: +41 44 381 22 63
-opening_hours: Mo 09:00-12:30; Tu off; We off; Th,Fr 09:00-12:30,15:00-18:30; Sa 09:00-13:00
+opening_hours: Mo 09:00-13:00; Th,Fr 09:00-12:30,14:00-18:30; Sa 08:00-13:00; Tu off;
+    We off
 website: https://tritt.ch/

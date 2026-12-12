@@ -1,5 +1,5 @@
 ---
-title: "Chicorée"
+title: "Chîcorée"
 url: /bachenbuelach/chicoree/
 shop: Kleidung
 ---

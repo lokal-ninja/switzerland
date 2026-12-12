@@ -7,6 +7,5 @@ city: Lausanne 26
 street: Route de Praz-Gilliard
 housenumber: "1"
 phone: +41 21 784 11 44
-opening_hours: Tu-We,Fr 08:00-12:00, 14:30-18:00; Th,Sa 08:00-12:00; 2026 Oct 10-2026
-    Oct 25 Tu-We,Fr 08:00-12:00, 14:30-17:00
+opening_hours: Tu-We,Fr 08:00-12:00, 14:30-18:00; Th,Sa 08:00-12:00
 website: ""

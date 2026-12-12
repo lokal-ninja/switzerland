@@ -1,6 +1,6 @@
 ---
 title: Corcelles NE
 url: /corcelles-ne/
-latitude: 46.984
-longitude: 6.879
+latitude: 46.986
+longitude: 6.865
 ---

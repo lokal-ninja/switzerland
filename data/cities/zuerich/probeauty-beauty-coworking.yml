@@ -7,5 +7,5 @@ city: Zürich
 street: Wolframplatz
 housenumber: "1"
 phone: ""
-opening_hours: appointment only
+opening_hours: '"by appointment only"'
 website: ""

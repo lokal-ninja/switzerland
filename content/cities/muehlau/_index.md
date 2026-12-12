@@ -1,6 +1,6 @@
 ---
 title: Mühlau
 url: /muehlau/
-latitude: 47.23
-longitude: 8.389
+latitude: 47.229
+longitude: 8.387
 ---

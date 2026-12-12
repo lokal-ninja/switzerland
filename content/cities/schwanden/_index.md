@@ -1,6 +1,6 @@
 ---
 title: Schwanden
 url: /schwanden/
-latitude: 46.991
-longitude: 9.063
+latitude: 46.996
+longitude: 9.066
 ---

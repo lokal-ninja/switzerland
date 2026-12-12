@@ -1,6 +1,6 @@
 ---
 title: Deitingen
 url: /deitingen/
-latitude: 47.213
-longitude: 7.62
+latitude: 47.215
+longitude: 7.618
 ---

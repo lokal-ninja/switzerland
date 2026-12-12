@@ -1,6 +1,6 @@
 ---
 title: Riedholz
 url: /riedholz/
-latitude: 47.23
-longitude: 7.568
+latitude: 47.231
+longitude: 7.57
 ---

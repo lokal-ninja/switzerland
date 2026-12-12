@@ -1,6 +1,6 @@
 ---
 title: Hergiswil
 url: /hergiswil/
-latitude: 46.984
-longitude: 8.311
+latitude: 46.986
+longitude: 8.312
 ---
