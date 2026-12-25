@@ -1,6 +1,6 @@
 ---
 title: Pfyn
 url: /pfyn/
-latitude: 47.594
-longitude: 8.966
+latitude: 47.59
+longitude: 8.943
 ---

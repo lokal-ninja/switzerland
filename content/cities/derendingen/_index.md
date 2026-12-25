@@ -1,6 +1,6 @@
 ---
 title: Derendingen
 url: /derendingen/
-latitude: 47.185
-longitude: 7.592
+latitude: 47.2
+longitude: 7.582
 ---

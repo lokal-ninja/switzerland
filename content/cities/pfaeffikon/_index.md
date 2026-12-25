@@ -1,6 +1,6 @@
 ---
 title: Pfäffikon
 url: /pfaeffikon/
-latitude: 47.202
-longitude: 8.778
+latitude: 47.371
+longitude: 8.776
 ---

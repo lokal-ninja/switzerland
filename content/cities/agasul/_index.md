@@ -1,6 +1,6 @@
 ---
 title: Agasul
 url: /agasul/
-latitude: 47.425
-longitude: 8.738
+latitude: 47.426
+longitude: 8.742
 ---

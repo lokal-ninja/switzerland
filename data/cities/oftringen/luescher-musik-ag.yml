@@ -7,5 +7,6 @@ city: Oftringen
 street: Baslerstrasse
 housenumber: "27"
 phone: +41 62 797 50 88
-opening_hours: ""
+opening_hours: Mo,Su off; Tu-We,Fr 09:00-12:00,13:30-18:30; Th 09:00-12:00,13:30-20:00;
+    Sa 09:00-16:00
 website: ""

@@ -1,6 +1,6 @@
 ---
 title: Biberist
 url: /biberist/
-latitude: 47.183
-longitude: 7.562
+latitude: 47.191
+longitude: 7.553
 ---

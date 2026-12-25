@@ -1,6 +1,6 @@
 ---
 title: Märstetten
 url: /maerstetten/
-latitude: 47.584
-longitude: 9.072
+latitude: 47.588
+longitude: 9.052
 ---

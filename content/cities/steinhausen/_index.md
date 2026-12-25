@@ -1,6 +1,6 @@
 ---
 title: Steinhausen
 url: /steinhausen/
-latitude: 47.196
-longitude: 8.483
+latitude: 47.197
+longitude: 8.486
 ---

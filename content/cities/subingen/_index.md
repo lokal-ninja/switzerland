@@ -1,6 +1,6 @@
 ---
 title: Subingen
 url: /subingen/
-latitude: 47.196
-longitude: 7.606
+latitude: 47.194
+longitude: 7.613
 ---

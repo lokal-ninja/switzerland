@@ -1,6 +1,6 @@
 ---
 title: Pfäffikon SZ
 url: /pfaeffikon-sz/
-latitude: 47.201
-longitude: 8.793
+latitude: 47.202
+longitude: 8.778
 ---

@@ -1,5 +1,5 @@
 ---
 title: "Landi"
 url: /willisau/landi/
-shop: Supermarkt
+shop: Dorfladen
 ---
